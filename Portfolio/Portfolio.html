@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boburbek Shomurodov | IT Talabasi va Veb Dasturchi</title>
+    <meta name="description"
+        content="Boburbek Shomurodovning portfoliosi, HTML, CSS va JavaScript bo'yicha mutaxassis IT talabasi.">
+    <link rel="stylesheet" href="Portfolio.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">B<span>B</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Men haqimda</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Salom, men</p>
+                <h1 class="name">Boburbek <br><span class="highlight">Shomurodov</span></h1>
+                <h2 class="role">IT Talabasi <span class="typing-cursor">|</span></h2>
+                <p class="summary">Men veb dasturlashga qiziqaman, dinamik va ajoyib zamonaviy veb loyihalarini
+                    yarataman.</p>
+                <div class="cta-buttons">
+                    <a href="#about" class="btn btn-primary">Batafsil ma'lumot</a>
+                    <a href="#skills" class="btn btn-secondary">Ko'nikmalarim</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="profile-card">
+                    <div class="profile-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Bo'lajak Dasturchi</h3>
+                        <p>2012-yildan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="section-title">
+                <h2>Men <span class="highlight">Haqimda</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text glass-card">
+                    <p>Salom! Mening ismim <strong>Boburbek Shomurodov</strong>. Men 2012-yil 17-mayda tug'ilganman.
+                        Hozirda yoshim <span id="age">14</span> da va men veb dasturlashga katta e'tibor qaratgan holda
+                        IT yo'nalishida o'qiyapman.</p>
+                    <p>Menga to'g'ri va aniq tuzilgan veb-sahifalar yaratish, ularga zamonaviy, e'tiborni tortuvchi
+                        dizaynlar berish va ularni interaktivlik bilan jonlantirish yoqadi.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <i class="fa-solid fa-calendar-day"></i>
+                            <div>
+                                <h4>17-May, 2012-yil</h4>
+                                <p>Tug'ilgan sana</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <h4>IT Talabasi</h4>
+                                <p>Hozirgi holat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="section-title">
+                <h2>Texnik <span class="highlight">Ko'nikmalar</span></h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-card glass-card" style="--accent-color: #e34c26;">
+                    <div class="skill-header">
+                        <i class="fa-brands fa-html5 skill-icon"></i>
+                        <div class="skill-info">
+                            <h3>HTML5</h3>
+                            <span class="skill-percentage">78%</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="78"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card" style="--accent-color: #264de4;">
+                    <div class="skill-header">
+                        <i class="fa-brands fa-css3-alt skill-icon"></i>
+                        <div class="skill-info">
+                            <h3>CSS3</h3>
+                            <span class="skill-percentage">89%</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="89"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card" style="--accent-color: #f0db4f;">
+                    <div class="skill-header">
+                        <i class="fa-brands fa-js skill-icon" style="color: #f0db4f;"></i>
+                        <div class="skill-info">
+                            <h3>JavaScript</h3>
+                            <span class="skill-percentage">66%</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="66"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Boburbek Shomurodov. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="Portfolio.js"></script>
+</body>
+
+</html>
